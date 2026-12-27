@@ -1,4 +1,4 @@
-<img width="360" height="360" alt="69ff8d81-c61e-49d1-a110-d5268ab26230" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" />
+<img width="360" height="360" alt="moveMEsound logo" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" />
 
 # moveMEsound
 
@@ -18,6 +18,8 @@ No more manually changing audio devices when moving between your desktop, televi
 - Intelligent window movement detection
 - Monitor-specific audio device assignments
 - Multi-monitor audio management
+- Volume and mute for each monitor's speakers
+- Light and dark themes that can match Windows
 
 ## Ideal For
 
@@ -28,11 +30,26 @@ No more manually changing audio devices when moving between your desktop, televi
 
 ## Downloads
 
-Installers will be available in the Releases section.
+1. Download `moveMEsound.exe` from the [Releases](https://github.com/DorfWorks/moveMEsound/releases) section.
+2. Put it in a folder where it can stay, and run it. No installer is needed.
+3. Choose the speakers for each display. **Test** plays a chime so you can tell them apart.
 
-## Development Status
+### Security Warnings
 
-Currently under development.
+moveMEsound is not code signed, because signing certificates are expensive. Windows or your antivirus may show a warning, or flag the file as a false positive, when you download or first run it.
+
+If you're worried, you can check the file yourself before running it:
+
+- [Jotti's malware scan](https://virusscan.jotti.org/)
+- [VirusTotal](https://www.virustotal.com/gui/home/upload)
+
+Only download moveMEsound from this repository's [Releases](https://github.com/DorfWorks/moveMEsound/releases) section.
+
+## Good to Know
+
+- **Sound moves per app, not per window.** Windows keeps one speaker choice per program. If one browser has windows on two displays, both use the speakers of the window you moved last.
+- **Apps closed before moveMEsound exits** may reopen on the speakers they last used. Run moveMEsound again, or reset it in Settings > System > Sound > Volume mixer.
+- **Windows updates:** moveMEsound relies on an internal Windows feature, so a major update could affect it.
 
 ## Support
 
@@ -40,6 +57,6 @@ Use the Issues section to report bugs, request features, or provide feedback.
 
 ---
 
-Copyright © 2026 DorfWorks. All rights reserved.
+Copyright © 2027 DorfWorks LLC. All rights reserved.
 
 **Built from curiosity. Driven by code.**
