@@ -25,12 +25,41 @@ No more manually changing audio devices when moving between your desktop, televi
 - Update check at launch
 - Light and dark themes that can match Windows
 
+## How It Works
+
+1. Choose the speakers for each display.
+2. Move an app's window to another display, and its sound moves to that display's speakers. Move it back, and the sound comes back too.
+3. To change one app, click its speakers in the list:
+   - **Follow display:** the sound moves with the window. This is the default.
+   - **Shared:** the app plays on every display ticked under **Shared speakers**.
+   - **A specific speaker:** the app always uses that one.
+
+moveMEsound runs in the system tray and can start with Windows. When you pause or exit it, open apps get their original speakers back.
+
 ## Ideal For
 
 - Multi-monitor desktop setups
 - PC gaming and streaming
 - Home theater PCs
 - Desktop and television configurations
+
+## Project Details
+
+- **Developer:** DorfWorks LLC
+- **Latest version:** [see Releases](https://github.com/DorfWorks/moveMEsound/releases/latest)
+- **Platform:** Windows, with macOS and Linux versions planned
+- **Type:** desktop app that runs in the system tray
+
+## Requirements
+
+| Windows version | Supported? |
+|---|---|
+| Windows 11 (64-bit, Intel or AMD) | Yes |
+| Windows 11 on ARM | Should work, not tested yet |
+| Windows 10 version 21H2 or later (64-bit, Intel or AMD) | Should work, not tested yet. Shared speakers may not be available |
+| Windows 10 32-bit or ARM | No |
+
+If you try it on a version that hasn't been tested, please share how it went in the Issues section.
 
 ## Downloads
 
@@ -54,6 +83,7 @@ Only download moveMEsound from this repository's [Releases](https://github.com/D
 ## Good to Know
 
 - **Sound moves per app, not per window.** Windows keeps one speaker choice per program. If one browser has windows on two displays, both use the speakers of the window you moved last.
+- **Shared speakers have a small delay.** The extra speakers play slightly behind the first, which can sound like an echo if they're in the same room.
 - **Apps closed before moveMEsound exits** may reopen on the speakers they last used. Run moveMEsound again, or reset it in Settings > System > Sound > Volume mixer.
 - **Update check:** at launch, moveMEsound asks GitHub for the latest version number. It sends no personal information, and you can turn it off in the app.
 - **Windows updates:** moveMEsound relies on an internal Windows feature, so a major update could affect it.
