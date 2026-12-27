@@ -19,6 +19,7 @@ No more manually changing audio devices when moving between your desktop, televi
 - Monitor-specific audio device assignments
 - Multi-monitor audio management
 - Volume and mute for each monitor's speakers
+- **SYNC** button that re-checks every display, speaker and app, and fixes sound in the wrong place
 - Light and dark themes that can match Windows
 
 ## Ideal For
@@ -30,9 +31,11 @@ No more manually changing audio devices when moving between your desktop, televi
 
 ## Downloads
 
-1. Download `moveMEsound.exe` from the [Releases](https://github.com/DorfWorks/moveMEsound/releases) section.
-2. Put it in a folder where it can stay, and run it. No installer is needed.
+1. Download `moveMEsound-Setup.exe` from the [Releases](https://github.com/DorfWorks/moveMEsound/releases) section.
+2. Run it and follow the steps. It installs just for you, so no administrator rights are needed.
 3. Choose the speakers for each display. **Test** plays a chime so you can tell them apart.
+
+To update, run the newer installer. Your settings are kept. To remove it, use Settings > Apps > Installed apps.
 
 ### Security Warnings
 
