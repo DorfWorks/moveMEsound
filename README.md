@@ -20,6 +20,9 @@ No more manually changing audio devices when moving between your desktop, televi
 - Multi-monitor audio management
 - Volume and mute for each monitor's speakers
 - **SYNC** button that re-checks every display, speaker and app, and fixes sound in the wrong place
+- Choose fixed speakers for any app
+- Play an app on several displays' speakers at once
+- Update check at launch
 - Light and dark themes that can match Windows
 
 ## Ideal For
@@ -52,6 +55,7 @@ Only download moveMEsound from this repository's [Releases](https://github.com/D
 
 - **Sound moves per app, not per window.** Windows keeps one speaker choice per program. If one browser has windows on two displays, both use the speakers of the window you moved last.
 - **Apps closed before moveMEsound exits** may reopen on the speakers they last used. Run moveMEsound again, or reset it in Settings > System > Sound > Volume mixer.
+- **Update check:** at launch, moveMEsound asks GitHub for the latest version number. It sends no personal information, and you can turn it off in the app.
 - **Windows updates:** moveMEsound relies on an internal Windows feature, so a major update could affect it.
 
 ## Support
