@@ -1,4 +1,4 @@
-<img width="360" height="360" alt="moveMEsound logo" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" />
+<img width="360" height="360" alt="moveMEsound logo" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" /> <img height="360" alt="moveMEsound main window" src="docs/screenshot.png" />
 
 # moveMEsound
 
