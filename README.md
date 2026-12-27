@@ -1,4 +1,5 @@
-<img width="480" height="480" alt="69ff8d81-c61e-49d1-a110-d5268ab26230" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" />
+<img width="360" height="360" alt="69ff8d81-c61e-49d1-a110-d5268ab26230" src="https://github.com/user-attachments/assets/40bd33d1-0050-4e6f-9777-9a51c3ed61b6" />
+
 # moveMEsound
 
 ### Move your window. Your sound follows.
