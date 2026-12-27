@@ -6,6 +6,8 @@
 
 Developed by **DorfWorks**
 
+**100% free. No data collection.**
+
 ## About
 
 moveMEsound is a Windows 11 audio management utility designed to automatically switch application audio between speakers based on which monitor the application window is located on.
@@ -46,6 +48,7 @@ moveMEsound runs in the system tray and can start with Windows. When you pause o
 ## Project Details
 
 - **Developer:** DorfWorks LLC
+- **Price:** 100% free
 - **Latest version:** [see Releases](https://github.com/DorfWorks/moveMEsound/releases/latest)
 - **Platform:** Windows, with macOS and Linux versions planned
 - **Type:** desktop app that runs in the system tray
@@ -60,6 +63,12 @@ moveMEsound runs in the system tray and can start with Windows. When you pause o
 | Windows 10 32-bit or ARM | No |
 
 If you try it on a version that hasn't been tested, please share how it went in the Issues section.
+
+## Privacy
+
+moveMEsound does not collect any data. Your settings stay on your PC.
+
+It only goes online to check GitHub for a newer version at launch, and you can turn that off in the app.
 
 ## Downloads
 
@@ -85,7 +94,6 @@ Only download moveMEsound from this repository's [Releases](https://github.com/D
 - **Sound moves per app, not per window.** Windows keeps one speaker choice per program. If one browser has windows on two displays, both use the speakers of the window you moved last.
 - **Shared speakers have a small delay.** The extra speakers play slightly behind the first, which can sound like an echo if they're in the same room.
 - **Apps closed before moveMEsound exits** may reopen on the speakers they last used. Run moveMEsound again, or reset it in Settings > System > Sound > Volume mixer.
-- **Update check:** at launch, moveMEsound asks GitHub for the latest version number. It sends no personal information, and you can turn it off in the app.
 - **Windows updates:** moveMEsound relies on an internal Windows feature, so a major update could affect it.
 
 ## Support
